@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajsharma0025)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dheeraj-sharma-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dheerajkaushik136@gmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/your-username?style=for-the-badge&color=blue&label=Followers)](https://github.com/dheeraj-srma)
+[![GitHub](https://img.shields.io/github/followers/your-username?style=for-the-badge&color=blue&label=Followers)](https://github.com/dheeraj-srma)
 
 <br/>
 
