@@ -67,7 +67,6 @@ I am a product-focused **AI & Data Science** student passionate about bridging t
 ## 💻 Tech Stack & Tooling
 
 ### 🧠 Artificial Intelligence & Data Science
-p
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
