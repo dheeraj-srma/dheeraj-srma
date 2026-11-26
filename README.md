@@ -1,105 +1,195 @@
-<div align="center">
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:0E7490&height=220&section=header&text=Dheeraj%20Sharma&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Applied%20AI&descSize=18&descAlignY=60&animation=fadeIn" />
+<a href="https://linkedin.com/in/dheerajsharma0025"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://dheeraj-sharma-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:dheerajkaushik136@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/dheeraj-srma"><img src="https://img.shields.io/github/followers/dheeraj-srma?label=Followers&style=for-the-badge&logo=github&color=64748b" /></a>
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/render?type=waving&color=gradient&customColorList=12,18,24&height=200&section=header&text=Hi%20there,%20I'm%20Dheeraj%20Sharma%20👋&fontSize=42&animation=fadeIn&fontColor=ffffff" width="100%" />
 
-### 🤖 AI & Data Science Student • ML Enthusiast • Full-Stack Developer • Product Builder
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajsharma0025)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dheeraj-sharma-portfolio.vercel.app)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dheerajkaushik136@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/your-username?style=for-the-badge&color=blue&label=Followers)](https://github.com/dheeraj-srma)
+Turning data into understanding, and understanding into intelligent systems.
+</div>🧭 About Me
+I'm an AI & Data Science undergraduate interested in the mathematics, statistics, and engineering behind intelligent systems. My work sits at the intersection of data analytics, machine learning, deep learning, and applied AI.
 
-<br/>
+I enjoy working through the complete lifecycle of a data problem: understanding the question, exploring and validating the data, building a model, evaluating its behaviour, and communicating what the results actually mean.
 
-</div>
+I'm particularly interested in:
+- Machine Learning: regression, classification, feature selection, model evaluation, and predictive modelling.
+- Deep Learning: neural networks, CNNs, representation learning, and computer vision.
+- Data Science & Statistics: exploratory analysis, statistical reasoning, visualization, and forecasting.
+- Applied AI: multimodal assistants, automation, and practical AI-powered tools.
+- Data Engineering & BI: reliable ingestion pipelines, structured datasets, business intelligence, and analytical systems.
+I prefer building things that solve real problems—not just models that look good in a notebook.
+🎓 Education
+Program	Institution	Focus
+B.Tech — Computer Science & Engineering (AI & Data Science)	TERii, affiliated with Kurukshetra University	Computing, AI & Data Science
+BS — Data Science	IIT Madras 🇮🇳	Statistics, Mathematics, Computing & Data Science
 
----
 
-## ⚡ Executive Summary
-
-I am a product-focused **AI & Data Science** student passionate about bridging the gap between raw data, machine intelligence, and user-centric software. Rather than building purely theoretical projects, I engineer end-to-end applications—from intuition-driven UI/UX design and scalable backend systems to deep learning models and data pipelines.
-
----
-
-## 🎓 Education & Academic Background
-
-| Degree / Program | Institution | Focus Areas |
-| :--- | :--- | :--- |
-| **B.Tech in Computer Science** | *AI & Data Science Specialization* | ML Algorithms, Software Engineering, Systems |
-| **BS in Data Science** | **IIT Madras** 🇮🇳 | Statistical Modeling, Data Analytics, Python & SQL |
-
----
-
-## 💡 Top Engineering Projects
-
-<br/>
-
+🧪 Machine Learning Lab
+A growing collection of hands-on experiments focused on understanding algorithms, their assumptions, mathematical intuition, implementation, and evaluation.
+Completed experiments
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AURA — Autonomous Desktop AI Assistant</h3>
-      <p>An intelligent, multimodal desktop assistant designed to handle voice, vision, and system automation seamlessly.</p>
-      <ul>
-        <li><b>Voice & Vision:</b> Real-time speech recognition & image understanding.</li>
-        <li><b>Multilingual:</b> Natural conversational support across languages.</li>
-        <li><b>Automation:</b> Automated task execution & PDF generation.</li>
-      </ul>
-      <p><b>Tech Stack:</b> Python, LLMs, Computer Vision, Speech Recog, Desktop Automation</p>
-      <a href="https://github.com/your-username/aura-ai-assistant"><b>View Repository »</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📦 Enterprise Hardware Order Management Portal</h3>
-      <p>Full-stack inventory and dealer management ecosystem engineered for warehouse operations and B2B orders.</p>
-      <ul>
-        <li><b>Inventory & Dealer Portal:</b> Real-time tracking and order processing.</li>
-        <li><b>Analytics Dashboard:</b> Data visualization for returns & replacement flow.</li>
-        <li><b>Robust Backend:</b> Relational schema with PostgreSQL.</li>
-      </ul>
-      <p><b>Tech Stack:</b> Python, Streamlit/Django, PostgreSQL, SQL, Data Analytics</p>
-      <a href="https://github.com/your-username/hardware-order-system"><b>View Repository »</b></a>
-    </td>
-  </tr>
-</table>
+<tr>
+<td width="50%" valign="top">01 · House Price Prediction
+California Housing Dataset
 
----
+Implemented and compared regularized regression models:
+- Linear Regression
+- Ridge Regression (L2)
+- Lasso Regression (L1)
+- Cross-validation and hyperparameter tuning
+- Feature selection and coefficient analysis
+Evaluation: MAE · RMSE · R²
+Best observed R²: ~0.576
+Model	MAE	RMSE	R²
+Linear Regression	0.5332	0.7456	0.5758
+Ridge	0.5332	0.7456	0.5758
+Lasso	0.5332	0.7451	0.5764
 
-## 💻 Tech Stack & Tooling
 
-### 🧠 Artificial Intelligence & Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+<a href="https://github.com/dheeraj-srma/House-Price-Prediction-Model/blob/main/house_price_prd.ipynb">Open notebook ↗</a>
+</td>
+<td width="50%" valign="top">02 · Handwritten Digit Recognition
+MNIST / handwritten digit classification
 
-### 📊 Data Analytics & Databases
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+Exploring a multi-class classification workflow:
+- Image preprocessing and visualization
+- Flattened pixel representations
+- Multi-class model training
+- Confusion matrix analysis
+- Per-class Precision, Recall and F1-score
+- Model evaluation and error analysis
+Evaluation: Accuracy · Precision · Recall · F1
 
-### 🌐 Full-Stack Development
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<a href="https://github.com/dheeraj-srma/House-Price-Prediction-Model/blob/main/handwritten_digits%20recogniser.ipynb">Open notebook ↗</a>
+</td>
+</tr>
+</table>Model development roadmap
+The next experiments extend from classical machine learning into neural computation and deep learning.
+Area	Models & concepts
+Regression & regularization	Linear, Ridge, Lasso, feature selection
+Classification	Logistic Regression, multi-class classification, evaluation
+Neural Networks	Perceptron, MLP, ANN, backpropagation
+Associative Memory	Hebbian learning, Delta Rule, Extended Delta Rule
+Recurrent Memory	Auto-associative memory, Bidirectional Associative Memory (BAM)
+Computer Vision	CNNs, image classification, transfer learning
+Deep Learning	TensorFlow/Keras, architecture experiments, model optimization
 
-### 🛠️ Programming & Developer Tools
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
----
+The roadmap represents topics I am studying and plan to implement—not a claim that every model is already trained.
 
-## 🚀 Current Learning & Specialization Goals
+🔬 Selected Projects
+<table>
+<tr>
+<td width="50%" valign="top">📊 NMIPL Analytics — Sales & Business Intelligence
+Nalka Metal Industries Pvt. Ltd.
 
-```text
-[▓▓▓▓▓▓▓▓▓▓▓▓▓▓░] Deep Learning & LLM Architectures
-[▓▓▓▓▓▓▓▓▓▓▓░░░░] MLOps, Docker & Containerization
-[▓▓▓▓▓▓▓▓▓░░░░░░] Distributed Systems & Scalable Backends
+An end-to-end analytics pipeline built around Tally ERP JSON exports.
+- Parsed and transformed nested transaction data.
+- Built reproducible sales, purchase and returns analytics.
+- Developed 26 analytical visualizations.
+- Performed ABC classification and SKU analysis.
+- Investigated customer, supplier and geographic concentration.
+- Added data-quality checks and business diagnostics.
+Stack: Python · Pandas · Jupyter · Matplotlib · JSON
+
+<a href="https://github.com/dheeraj-srma/NMIPL-Analytics-Project">Repository ↗</a>
+</td>
+<td width="50%" valign="top">🧠 AURA — Desktop AI Assistant
+A Python-based assistant exploring conversational AI, voice interfaces, and desktop automation.
+- Speech recognition and multilingual text-to-speech.
+- LLM-powered conversational interaction.
+- Image understanding and multimodal capabilities.
+- Desktop utilities and task automation.
+- PDF generation and system monitoring.
+Stack: Python · LLM APIs · Speech Recognition · gTTS · CustomTkinter
+
+<a href="https://github.com/dheeraj-srma/AURA-AI-Assitant">Repository ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">🗺️ CrimeData Engine — Public Data Intelligence
+A data-engineering platform for collecting and organizing public crime statistics and reported incidents across India.
+- Historical NCRB statistics ingestion.
+- Source discovery, extraction and validation.
+- Structured archival of official source documents.
+- District-level geographic mapping using LGD codes.
+- PostgreSQL and PostGIS-oriented data architecture.
+Stack: Python · PostgreSQL · PostGIS · Data Engineering · Geospatial Data
+
+<a href="https://github.com/dheeraj-srma/Crime-Data-Engine">Repository ↗</a>
+</td>
+<td width="50%" valign="top">📦 Business Operations & Inventory Intelligence
+An integrated platform connecting sales, inventory operations, and management analytics.
+- Dealer order processing and inventory workflows.
+- Stock reservation and approval lifecycle.
+- Tally ERP data synchronization.
+- Management dashboards and geographic intelligence.
+- Demand forecasting and inventory diagnostics.
+Stack: Python · FastAPI · SQL · PostgreSQL · Next.js · TypeScript
+
+<a href="https://github.com/dheeraj-srma/Business-Ops-Platform">Repository ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">👁️ Face Analyzer — Computer Vision
+A real-time visual analysis project using face detection and pretrained deep learning models.
+- Face detection using OpenCV DNN.
+- Age and gender estimation.
+- Facial emotion analysis using DeepFace.
+- Webcam and image-based inference.
+Stack: Python · OpenCV · DeepFace · NumPy
+
+<a href="https://github.com/dheeraj-srma/Face-Analyzer">Repository ↗</a>
+</td>
+<td width="50%" valign="top">🧩 More Engineering Work
+I also explore software tools that support practical problem-solving, including data collection utilities, automation, and application engineering.
+- Amazon product data collection.
+- Multimodal AI experimentation.
+- Business process and billing tools.
+- Data-driven prototypes and dashboards.
+<a href="https://github.com/dheeraj-srma?tab=repositories">Browse all repositories ↗</a>
+</td>
+</tr>
+</table>🧰 Technical Toolkit
+<div align="center">Languages & Querying
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/R%20(language)-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />Data Science & Machine Learning
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />Statistics, Analytics & Data Systems
+<img src="https://img.shields.io/badge/R%20Language-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />Development & Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,fastapi,django,streamlit,docker&theme=dark" /></div>📚 Current Focus
+R is part of my current statistical-computing learning path; I'm building familiarity with its data handling, statistical analysis, and visualization ecosystem.
+Focus Area	What I'm exploring
+Statistical Computing with R	Data manipulation, statistical tests, visualization and modelling
+Machine Learning	Model selection, regularization, feature engineering and evaluation
+Deep Learning	ANN, CNN, backpropagation and neural architectures
+AI Systems	LLMs, multimodal interaction and intelligent agents
+Data Engineering	Data pipelines, validation, PostgreSQL and geospatial systems
+
+
+📈 GitHub Activity
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=dheeraj-srma&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj-srma&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="90%" src="https://streak-stats.demolab.com?user=dheeraj-srma&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dheeraj-srma&theme=tokyo-night&hide_border=true&area=true" /></div>🌌 Beyond the Repository
+Outside the usual data workflow, I'm fascinated by mathematics, physics, space science, and the history of scientific ideas. I enjoy understanding why things work just as much as learning how to implement them.
+
+I believe good engineering begins with curiosity, rigorous thinking, and the willingness to experiment.
+<div align="center">Let's connect and build something meaningful.
+<a href="https://linkedin.com/in/dheerajsharma0025"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://dheeraj-sharma-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" /></a>
+<a href="mailto:dheerajkaushik136@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:172554,100:0B1020&height=110&section=footer" /></div>
